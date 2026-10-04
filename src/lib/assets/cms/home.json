@@ -17,7 +17,7 @@
       "home-page.hero.hero-button-container.about-nav.url": "/about",
       "home-page.hero.hero-button-container.contact-nav.text": "contact",
       "home-page.hero.hero-button-container.contact-nav.url": "/contact",
-      "home-page.featured-projects-container.title": "Featured projects",
+      "home-page.featured-projects-container.title": "Featured",
       "home-page.featured-projects-container.description": "Featured applications that I'm proud to have been involved with in the past! These applications are the result of hard work and aim to empower their users.",
       "home-page.featured-projects-container.vitality-card.title": "Vitality",
       "home-page.featured-projects-container.vitality-card.description": "Vitality is a personalised, science backed health and wellbeing program that supports you in making healthier choices every day.",
@@ -25,7 +25,8 @@
       "home-page.featured-projects-container.logridge-card.title": "Logridge",
       "home-page.featured-projects-container.logridge-card.description": "Logridge is an efficient HTTP-based log aggregator designed for seamless log storage and management.",
       "home-page.featured-projects-container.logridge-card.url": "/projects/logridge",
-      "home-page.code-projects-container.title": "Code projects",
+      "home-page.wip-projects-container.title": "Projects in flight",
+      "home-page.code-projects-container.title": "Other projects",
       "home-page.code-projects-container.description": "Fun projects that I spent a few weeks each on. These guys are low stakes and small scope hobby projects that were made for my own benefit more than anyone else's.",
       "home-page.code-projects-container.geo-vic-card.title": "Victorian POIs",
       "home-page.code-projects-container.geo-vic-card.description": "(Port Phillip Bay in the gif) 3D modeled and printed places of interest in Victoria",
@@ -238,6 +239,23 @@
                 "description": "@i18n:home-page.featured-projects-container.logridge-card.description",
                 "image": "@media:logridge-image",
                 "url": "@i18n:home-page.featured-projects-container.logridge-card.url"
+              }
+            }
+          ]
+        },
+        {
+          "id": "wip-projects-container",
+          "type": "container",
+          "props": {
+            "title": "@i18n:home-page.wip-projects-container.title",
+            "layout-style": "list"
+          },
+          "children": [
+            {
+              "id": "project-embed",
+              "type": "embeddedFrame",
+              "props": {
+                "url": "https://roadmap.kooperlingohr.com/projects/0jgr9ztgd9853i6?embed=true"
               }
             }
           ]

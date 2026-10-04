@@ -291,11 +291,11 @@ export const projectContent: Record<string, CmsDocumentObject> = {
       {
         id: "redirected-visit-button",
         label: "Visit",
-        href: "https://redirected.dev/",
+        href: "https://trackingpixelapp.pages.dev/",
         icon: "ArrowRightToBracketOutline",
       },
     ],
-    embedUrl: "https://redirected.dev/",
+    embedUrl: "https://trackingpixelapp.pages.dev/",
   }),
 
   portfolio: buildProjectDoc("portfolio", {
