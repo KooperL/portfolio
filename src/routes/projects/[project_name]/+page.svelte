@@ -7,6 +7,7 @@
   import type { PageData } from "../$types";
   import { projectContent } from "$lib/config";
   import type { CmsDocumentObject } from "$lib/utils/CMS";
+  import { metadata } from "$lib/app/stores";
 
   export let data: PageData;
 
@@ -14,6 +15,17 @@
 
   const jsonContent =
     projectContent[data.project_name as keyof typeof projectContent] as CmsDocumentObject;
+
+  $: {
+    const project = jsonContent;
+    const pageData = project?.root?.[0]?.page;
+    if (pageData) {
+      metadata.set({
+        title: pageData.title,
+        description: pageData.description,
+      });
+    }
+  }
 </script>
 
 <div class="box-border p-8 w-full h-full">

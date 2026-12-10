@@ -105,6 +105,7 @@
           src={node.props.image}
           alt={node.props.title ?? node.id}
           class="rounded-t-lg overflow-hidden w-max"
+          loading="lazy"
         />
       </div>
       <div class="text-gray-700 dark:text-gray-300 {node.styling ?? ''}">
@@ -119,6 +120,7 @@
         src={node.props.image}
         alt={node.props.title ?? node.id}
         class="rounded-t-lg overflow-hidden w-full"
+        loading="lazy"
       />
     </div>
   {:else if node.type === "container"}
@@ -166,6 +168,7 @@
               src={node.props.image}
               alt={node.props.title ?? node.id}
               class="rounded-t-lg overflow-hidden w-96 h-48"
+              loading="lazy"
             />
           </div>
         {/if}
@@ -225,6 +228,7 @@
       src={node.props.media ?? node.props.src ?? ""}
       alt={node.props.alt ?? node.id}
       class={node.styling ?? ""}
+      loading="lazy"
     />
   {:else if node.type === "input"}
     <div class={node.styling ?? ""}>

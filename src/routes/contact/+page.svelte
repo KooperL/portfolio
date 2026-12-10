@@ -5,8 +5,18 @@
   import contactDoc from "$lib/assets/cms/contact.json";
   import type { CmsDocumentObject, FunctionRegistry } from "$lib/utils/CMS";
   import { Card } from "flowbite-svelte";
+  import { metadata } from "$lib/app/stores";
+  import { onMount } from "svelte";
 
   const doc: CmsDocumentObject = contactDoc as CmsDocumentObject;
+
+  onMount(() => {
+    metadata.set({
+      title: "Contact",
+      description:
+        "Get in touch with Kooper Lingohr. Send a message or connect through social links.",
+    });
+  });
 
   let submitted = false;
   let submittedSuccessfully = false;

@@ -23,6 +23,7 @@
   import { site } from "$lib/config";
   import { metadata, toast } from "$lib/app/stores";
   import { base } from "$app/paths";
+  import { page } from "$app/stores";
   import { onMount } from "svelte";
   import { isMobile } from "$lib/utils/responsive";
 
@@ -44,6 +45,12 @@
 <svelte:head>
   <title>{title}</title>
   <meta name="description" content={description} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content="https://kooperlingohr.com{$page.url.pathname}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://kooperlingohr.com/og-image.jpg" />
+  <link rel="canonical" href="https://kooperlingohr.com{$page.url.pathname}" />
 </svelte:head>
 
 <div class="flex h-full flex-col">
